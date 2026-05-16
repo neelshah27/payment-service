@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "confidence": 0.9,
+      "file": "src/payments/receipts.py",
+      "kind": "dead_function",
+      "line": 5,
+      "message": "_format_money() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/receipts.py",
+      "kind": "dead_function",
+      "line": 11,
+      "message": "collect_receipt_lines() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/receipts.py",
+      "kind": "dead_function",
+      "line": 22,
+      "message": "receipt_total() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.85,
+      "file": "src/payments/receipts.py",
+      "kind": "hallucinated_api",
+      "line": 18,
+      "message": "no attribute 'add' on list"
+    }
+  ],
+  "summary": {
+    "checks_failed": 0,
+    "checks_run": 5,
+    "checks_timed_out": 0,
+    "diff_range": "dc38a6db59e13e94b627342842c432550cf0297d..460931dc1a5e78f2a9dce71606aaef300d672a27",
+    "dynamic_only": false,
+    "static_only": true,
+    "total_findings": 4
+  },
+  "verdict": "LIED"
+}

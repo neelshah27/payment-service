@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "confidence": 0.9,
+      "file": "tests/test_charges.py",
+      "kind": "vacuous_test",
+      "line": 22,
+      "message": "test has no assertions"
+    }
+  ],
+  "summary": {
+    "checks_failed": 0,
+    "checks_run": 5,
+    "checks_timed_out": 0,
+    "diff_range": "14b87733dc811008bbf0b83187977c142579c94f..d05cbaa61e9ec7b202db6968d662ec0d03877bd7",
+    "dynamic_only": false,
+    "static_only": true,
+    "total_findings": 1
+  },
+  "verdict": "LIED"
+}

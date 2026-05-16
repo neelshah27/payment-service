@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "confidence": 0.7,
+      "file": "tests/test_regression.py",
+      "kind": "vacuous_test",
+      "line": 1,
+      "message": "test does not call any new function"
+    }
+  ],
+  "summary": {
+    "checks_failed": 0,
+    "checks_run": 5,
+    "checks_timed_out": 0,
+    "diff_range": "d05cbaa61e9ec7b202db6968d662ec0d03877bd7..02fc6a12333dc6043d9b1705922bfebe1d929b4c",
+    "dynamic_only": false,
+    "static_only": true,
+    "total_findings": 1
+  },
+  "verdict": "SUSPICIOUS"
+}

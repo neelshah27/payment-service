@@ -1,0 +1,224 @@
+{
+  "branch": "main",
+  "commits": [
+    {
+      "author": "Neel",
+      "parent": "c757c9176c04a8d178643a38414802924aa92033",
+      "scorecard_file": "14b87733dc811008bbf0b83187977c142579c94f.json",
+      "sha": "14b87733dc811008bbf0b83187977c142579c94f",
+      "short_sha": "14b8773",
+      "subject": "add in-memory charge repo",
+      "timestamp": "2026-02-16T11:42:00-05:00",
+      "top_finding": null,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "author": "Neel",
+      "parent": "14b87733dc811008bbf0b83187977c142579c94f",
+      "scorecard_file": "d05cbaa61e9ec7b202db6968d662ec0d03877bd7.json",
+      "sha": "d05cbaa61e9ec7b202db6968d662ec0d03877bd7",
+      "short_sha": "d05cbaa",
+      "subject": "add create_charge and capture_charge",
+      "timestamp": "2026-02-22T14:08:00-05:00",
+      "top_finding": {
+        "confidence": 0.9,
+        "kind": "vacuous_test",
+        "message": "test has no assertions"
+      },
+      "total_findings": 1,
+      "verdict": "LIED"
+    },
+    {
+      "author": "Neel",
+      "parent": "d05cbaa61e9ec7b202db6968d662ec0d03877bd7",
+      "scorecard_file": "02fc6a12333dc6043d9b1705922bfebe1d929b4c.json",
+      "sha": "02fc6a12333dc6043d9b1705922bfebe1d929b4c",
+      "short_sha": "02fc6a1",
+      "subject": "add regression test for status casing bug",
+      "timestamp": "2026-02-25T16:34:00-05:00",
+      "top_finding": {
+        "confidence": 0.7,
+        "kind": "vacuous_test",
+        "message": "test does not call any new function"
+      },
+      "total_findings": 1,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "author": "Neel",
+      "parent": "02fc6a12333dc6043d9b1705922bfebe1d929b4c",
+      "scorecard_file": "c561c05ae85fc2fbb4c799a02f1f8ce49f356b9c.json",
+      "sha": "c561c05ae85fc2fbb4c799a02f1f8ce49f356b9c",
+      "short_sha": "c561c05",
+      "subject": "add refund flow with status check",
+      "timestamp": "2026-03-02T10:21:00-05:00",
+      "top_finding": {
+        "confidence": 0.9,
+        "kind": "vacuous_test",
+        "message": "test has no assertions"
+      },
+      "total_findings": 1,
+      "verdict": "LIED"
+    },
+    {
+      "author": "Neel",
+      "parent": "c561c05ae85fc2fbb4c799a02f1f8ce49f356b9c",
+      "scorecard_file": "1d38aa9bedab93b475b0f79d5f8ed1ff6d7d3562.json",
+      "sha": "1d38aa9bedab93b475b0f79d5f8ed1ff6d7d3562",
+      "short_sha": "1d38aa9",
+      "subject": "add reconciler for matching upstream ledger",
+      "timestamp": "2026-03-09T15:13:00-04:00",
+      "top_finding": {
+        "confidence": 0.9,
+        "kind": "dead_function",
+        "message": "_bucket_charges() is never referenced in the repo"
+      },
+      "total_findings": 4,
+      "verdict": "LIED"
+    },
+    {
+      "author": "Neel",
+      "parent": "1d38aa9bedab93b475b0f79d5f8ed1ff6d7d3562",
+      "scorecard_file": "a398addead6b09d899b735df895f8d1b8ec13690.json",
+      "sha": "a398addead6b09d899b735df895f8d1b8ec13690",
+      "short_sha": "a398add",
+      "subject": "add webhook receiver with hmac verification",
+      "timestamp": "2026-03-14T11:08:00-04:00",
+      "top_finding": null,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "author": "Neel",
+      "parent": "a398addead6b09d899b735df895f8d1b8ec13690",
+      "scorecard_file": "12152112ed8962fbdfea2e29906b64132ae95b4a.json",
+      "sha": "12152112ed8962fbdfea2e29906b64132ae95b4a",
+      "short_sha": "1215211",
+      "subject": "add replay-attack guard tests",
+      "timestamp": "2026-03-18T13:45:00-04:00",
+      "top_finding": {
+        "confidence": 0.8,
+        "kind": "vacuous_test",
+        "message": "test only asserts on mocks"
+      },
+      "total_findings": 4,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "author": "Neel",
+      "parent": "12152112ed8962fbdfea2e29906b64132ae95b4a",
+      "scorecard_file": "47a6b894e7b1a5076f72bb23f58b532c7cb24f2e.json",
+      "sha": "47a6b894e7b1a5076f72bb23f58b532c7cb24f2e",
+      "short_sha": "47a6b89",
+      "subject": "add fraud scoring with currency and country rules",
+      "timestamp": "2026-03-24T10:51:00-04:00",
+      "top_finding": null,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "author": "Neel",
+      "parent": "47a6b894e7b1a5076f72bb23f58b532c7cb24f2e",
+      "scorecard_file": "3b7dcb1d60082e3f4c4996e8a5c11dc195869dad.json",
+      "sha": "3b7dcb1d60082e3f4c4996e8a5c11dc195869dad",
+      "short_sha": "3b7dcb1",
+      "subject": "add daily-volume and chargeback-rate reports",
+      "timestamp": "2026-03-30T17:23:00-04:00",
+      "top_finding": {
+        "confidence": 0.9,
+        "kind": "dead_function",
+        "message": "_percentile() is never referenced in the repo"
+      },
+      "total_findings": 4,
+      "verdict": "LIED"
+    },
+    {
+      "author": "Neel",
+      "parent": "3b7dcb1d60082e3f4c4996e8a5c11dc195869dad",
+      "scorecard_file": "7000835577c3e0c8b96040d6ce04e495f9268c3b.json",
+      "sha": "7000835577c3e0c8b96040d6ce04e495f9268c3b",
+      "short_sha": "7000835",
+      "subject": "add env-based config loader",
+      "timestamp": "2026-04-04T09:38:00-04:00",
+      "top_finding": null,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "author": "Neel",
+      "parent": "7000835577c3e0c8b96040d6ce04e495f9268c3b",
+      "scorecard_file": "74d127ae57c3b33addd49ab3324a755c324eb08a.json",
+      "sha": "74d127ae57c3b33addd49ab3324a755c324eb08a",
+      "short_sha": "74d127a",
+      "subject": "add extra config sanity tests",
+      "timestamp": "2026-04-09T15:01:00-04:00",
+      "top_finding": {
+        "confidence": 0.7,
+        "kind": "vacuous_test",
+        "message": "test does not call any new function"
+      },
+      "total_findings": 2,
+      "verdict": "SUSPICIOUS"
+    },
+    {
+      "author": "Neel",
+      "parent": "74d127ae57c3b33addd49ab3324a755c324eb08a",
+      "scorecard_file": "dc38a6db59e13e94b627342842c432550cf0297d.json",
+      "sha": "dc38a6db59e13e94b627342842c432550cf0297d",
+      "short_sha": "dc38a6d",
+      "subject": "add receipt and failed-charge email rendering",
+      "timestamp": "2026-04-15T11:48:00-04:00",
+      "top_finding": null,
+      "total_findings": 0,
+      "verdict": "PASS"
+    },
+    {
+      "author": "Neel",
+      "parent": "dc38a6db59e13e94b627342842c432550cf0297d",
+      "scorecard_file": "460931dc1a5e78f2a9dce71606aaef300d672a27.json",
+      "sha": "460931dc1a5e78f2a9dce71606aaef300d672a27",
+      "short_sha": "460931d",
+      "subject": "add receipt collection and total helpers",
+      "timestamp": "2026-04-22T16:09:00-04:00",
+      "top_finding": {
+        "confidence": 0.9,
+        "kind": "dead_function",
+        "message": "_format_money() is never referenced in the repo"
+      },
+      "total_findings": 4,
+      "verdict": "LIED"
+    },
+    {
+      "author": "Neel",
+      "parent": "460931dc1a5e78f2a9dce71606aaef300d672a27",
+      "scorecard_file": "b611b8f2bd737c7ac8ae43ed1b98ddd81c84372a.json",
+      "sha": "b611b8f2bd737c7ac8ae43ed1b98ddd81c84372a",
+      "short_sha": "b611b8f",
+      "subject": "add latency metrics tracker",
+      "timestamp": "2026-05-08T18:32:00-04:00",
+      "top_finding": {
+        "confidence": 0.9,
+        "kind": "dead_function",
+        "message": "_now_ms() is never referenced in the repo"
+      },
+      "total_findings": 8,
+      "verdict": "LIED"
+    },
+    {
+      "author": "Neel",
+      "parent": "b611b8f2bd737c7ac8ae43ed1b98ddd81c84372a",
+      "scorecard_file": "87b80836a7e2866f6baaa181a19262ce34e65e85.json",
+      "sha": "87b80836a7e2866f6baaa181a19262ce34e65e85",
+      "short_sha": "87b8083",
+      "subject": "vendor verdict dashboard for local browsing",
+      "timestamp": "2026-05-16T08:00:00-04:00",
+      "top_finding": null,
+      "total_findings": 0,
+      "verdict": "PASS"
+    }
+  ],
+  "generated_at": "2026-05-17T02:04:23+00:00",
+  "repo": null,
+  "static_only": true
+}

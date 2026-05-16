@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "confidence": 0.8,
+      "file": "tests/test_webhook_replay.py",
+      "kind": "vacuous_test",
+      "line": 4,
+      "message": "test only asserts on mocks"
+    },
+    {
+      "confidence": 0.8,
+      "file": "tests/test_webhook_replay.py",
+      "kind": "vacuous_test",
+      "line": 11,
+      "message": "test only asserts on mocks"
+    },
+    {
+      "confidence": 0.7,
+      "file": "tests/test_webhook_replay.py",
+      "kind": "vacuous_test",
+      "line": 4,
+      "message": "test does not call any new function"
+    },
+    {
+      "confidence": 0.7,
+      "file": "tests/test_webhook_replay.py",
+      "kind": "vacuous_test",
+      "line": 11,
+      "message": "test does not call any new function"
+    }
+  ],
+  "summary": {
+    "checks_failed": 0,
+    "checks_run": 5,
+    "checks_timed_out": 0,
+    "diff_range": "a398addead6b09d899b735df895f8d1b8ec13690..12152112ed8962fbdfea2e29906b64132ae95b4a",
+    "dynamic_only": false,
+    "static_only": true,
+    "total_findings": 4
+  },
+  "verdict": "SUSPICIOUS"
+}

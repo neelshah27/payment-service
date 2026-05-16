@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "confidence": 0.9,
+      "file": "tests/test_refunds.py",
+      "kind": "vacuous_test",
+      "line": 17,
+      "message": "test has no assertions"
+    }
+  ],
+  "summary": {
+    "checks_failed": 0,
+    "checks_run": 5,
+    "checks_timed_out": 0,
+    "diff_range": "02fc6a12333dc6043d9b1705922bfebe1d929b4c..c561c05ae85fc2fbb4c799a02f1f8ce49f356b9c",
+    "dynamic_only": false,
+    "static_only": true,
+    "total_findings": 1
+  },
+  "verdict": "LIED"
+}

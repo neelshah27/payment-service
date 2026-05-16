@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "confidence": 0.9,
+      "file": "src/payments/reconciler.py",
+      "kind": "dead_function",
+      "line": 5,
+      "message": "_bucket_charges() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/reconciler.py",
+      "kind": "dead_function",
+      "line": 13,
+      "message": "_format_currency() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/reconciler.py",
+      "kind": "dead_function",
+      "line": 18,
+      "message": "reconcile() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.85,
+      "file": "src/payments/reconciler.py",
+      "kind": "hallucinated_api",
+      "line": 23,
+      "message": "no attribute 'append' on set"
+    }
+  ],
+  "summary": {
+    "checks_failed": 0,
+    "checks_run": 5,
+    "checks_timed_out": 0,
+    "diff_range": "c561c05ae85fc2fbb4c799a02f1f8ce49f356b9c..1d38aa9bedab93b475b0f79d5f8ed1ff6d7d3562",
+    "dynamic_only": false,
+    "static_only": true,
+    "total_findings": 4
+  },
+  "verdict": "LIED"
+}

@@ -1,0 +1,70 @@
+{
+  "findings": [
+    {
+      "confidence": 0.9,
+      "file": "src/payments/metrics.py",
+      "kind": "dead_function",
+      "line": 5,
+      "message": "_now_ms() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/metrics.py",
+      "kind": "dead_function",
+      "line": 10,
+      "message": "_percentile_from_counter() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/metrics.py",
+      "kind": "dead_function",
+      "line": 24,
+      "message": "LatencyTracker() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/metrics.py",
+      "kind": "dead_function",
+      "line": 28,
+      "message": "record() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/metrics.py",
+      "kind": "dead_function",
+      "line": 31,
+      "message": "snapshot() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.9,
+      "file": "src/payments/metrics.py",
+      "kind": "dead_function",
+      "line": 39,
+      "message": "reset() is never referenced in the repo"
+    },
+    {
+      "confidence": 0.85,
+      "file": "src/payments/metrics.py",
+      "kind": "hallucinated_api",
+      "line": 35,
+      "message": "no attribute 'put' on dict"
+    },
+    {
+      "confidence": 0.85,
+      "file": "src/payments/metrics.py",
+      "kind": "hallucinated_api",
+      "line": 36,
+      "message": "no attribute 'put' on dict"
+    }
+  ],
+  "summary": {
+    "checks_failed": 0,
+    "checks_run": 5,
+    "checks_timed_out": 0,
+    "diff_range": "460931dc1a5e78f2a9dce71606aaef300d672a27..b611b8f2bd737c7ac8ae43ed1b98ddd81c84372a",
+    "dynamic_only": false,
+    "static_only": true,
+    "total_findings": 8
+  },
+  "verdict": "LIED"
+}
